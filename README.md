@@ -1,6 +1,6 @@
 # Abdelhamid Thabet
 
-**Mechatronics Engineer** | Mechatronics graduate, German University in Cairo | Cairo, Egypt
+**Mechatronics Engineer** | Graduate of the German University in Cairo | Cairo, Egypt
 
 I build machines that see, decide and move.
 
