@@ -12,8 +12,8 @@ I program PLCs, set up motor drives and build embedded control systems. I wrote 
 
 | | |
 |:---:|:---:|
-| [![Block diagram of the turntable sorting line](images/plc-lines.jpg)](https://github.com/Abdelhamid17thabet/plc-projects) | [![The thesis vehicle in the lab](images/agv.jpg)](https://abdelhamid17thabet.github.io/#automated-guided-vehicle-thesis) |
-| **[PLC production lines](https://github.com/Abdelhamid17thabet/plc-projects)**<br>8 lines on Siemens S7-1200, run in the Factory I/O simulator, plus lab programs and motor drive tasks | **[Automated guided vehicle](https://abdelhamid17thabet.github.io/#automated-guided-vehicle-thesis)**<br>Bachelor thesis: I built the navigation and perception module with a camera, a Raspberry Pi and an Arduino |
+| [![Block diagram of the turntable sorting line](images/plc-lines.jpg)](https://github.com/Abdelhamid17thabet/plc-projects) | [![The thesis vehicle in the lab](images/agv.jpg)](https://github.com/Abdelhamid17thabet/automated-guided-vehicle) |
+| **[PLC production lines](https://github.com/Abdelhamid17thabet/plc-projects)**<br>8 lines on Siemens S7-1200, run in the Factory I/O simulator, plus lab programs and motor drive tasks | **[Automated guided vehicle](https://github.com/Abdelhamid17thabet/automated-guided-vehicle)**<br>Bachelor thesis: I built the navigation and perception module with a camera, a Raspberry Pi and an Arduino |
 | [![The arm and a second robot working on a cup](images/robotic-arm.jpg)](https://github.com/Abdelhamid17thabet/piercing-robotic-arm) | [![The camera view with a detected marker](images/marker-car.jpg)](https://github.com/Abdelhamid17thabet/marker-following-car) |
 | **[Piercing robotic arm](https://github.com/Abdelhamid17thabet/piercing-robotic-arm)**<br>Team project: inverse kinematics, smooth movements and simulation for a 3D-printed 4-axis arm | **[Marker-following car](https://github.com/Abdelhamid17thabet/marker-following-car)**<br>Team project: a car that finds a marker with OpenCV and steers after it |
 
