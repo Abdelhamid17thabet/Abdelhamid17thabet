@@ -6,7 +6,7 @@ I program PLCs, set up motor drives and build embedded control systems. I wrote 
 
 **I am open to any engineering role.** My first choices are embedded, automation and control engineering.
 
-[Portfolio](https://abdelhamid17thabet.github.io) | [CV (PDF)](https://abdelhamid17thabet.github.io/media/Abdelhamid_Thabet_Industrial_Automation_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/abdelhamid-thabet/) | [Email](mailto:abdelhamid17thabet@gmail.com)
+[Portfolio](https://abdelhamid17thabet.github.io) | [CV (PDF)](https://abdelhamid17thabet.github.io/media/Abdelhamid_Thabet_Industrial_Automation_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/abdelhamid-thabet/) | [abdelhamid17thabet@gmail.com](mailto:abdelhamid17thabet@gmail.com)
 
 ## Projects
 
