@@ -1,10 +1,10 @@
 # Abdelhamid Thabet
 
-**PLC and Automation Engineer** | Mechatronics graduate, German University in Cairo | Cairo, Egypt
+**Automation and Embedded Engineer** | Mechatronics graduate, German University in Cairo | Cairo, Egypt
 
 I program PLCs, set up motor drives and build embedded control systems. I wrote the ladder logic for 8 simulated production lines on Siemens S7-1200, and tested lab programs on physical Siemens, Allen-Bradley and Schneider PLCs. I also trained at Valeo on embedded control software for cars.
 
-**I am looking for an entry-level PLC, automation or control engineer role.** I am also open to embedded software roles.
+**I am open to any engineering role.** My first choices are embedded, automation and control engineering.
 
 [Portfolio](https://abdelhamid17thabet.github.io) | [CV (PDF)](https://abdelhamid17thabet.github.io/media/Abdelhamid_Thabet_Industrial_Automation_CV.pdf) | [LinkedIn](https://www.linkedin.com/in/abdelhamid-thabet/) | [Email](mailto:abdelhamid17thabet@gmail.com)
 
